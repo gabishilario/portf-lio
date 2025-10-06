@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meu Portfólio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #ffe6f0;
+            color: #4b2a48;
+            line-height: 1.6;
+            background-image: url('https://i.imgur.com/vHbqtNQ.png'), url('https://i.imgur.com/jP0ov6C.png');
+            background-repeat: no-repeat, no-repeat;
+            background-position: top left, bottom right;
+            background-size: 150px 150px, 150px 150px;
+            position: relative;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Borboletas rosas */
+        .butterfly {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background-image: url('https://i.pinimg.com/originals/8b/bf/36/8bbf36c7dbb67d3a6c6a384c27d6cf3b.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0.7;
+            animation: float 10s ease-in-out infinite;
+        }
+
+        /* Diferentes posições */
+        .butterfly:nth-child(1) { top: 10%; left: 5%; animation-delay: 0s; }
+        .butterfly:nth-child(2) { top: 25%; left: 80%; animation-delay: 2s; transform: scale(0.8) rotate(10deg); }
+        .butterfly:nth-child(3) { top: 60%; left: 20%; animation-delay: 4s; transform: scale(1.1); }
+        .butterfly:nth-child(4) { top: 75%; left: 70%; animation-delay: 6s; transform: scale(0.9); }
+        .butterfly:nth-child(5) { top: 50%; left: 50%; animation-delay: 3s; transform: scale(0.7); }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.7;
+            }
+            50% {
+                transform: translateY(-20px) rotate(10deg);
+                opacity: 1;
+            }
+        }
+
+        header {
+            background-color: #d85c99;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 0 0 30px 30px;
+            z-index: 10;
+        }
+
+        header h1 {
+            font-size: 3em;
+            text-shadow: 1px 1px 3px #b24f87;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            background: #fff0f8cc;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(216, 92, 153, 0.3);
+            position: relative;
+            z-index: 10;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            color: #d85c99;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #f8cce6;
+            padding-bottom: 10px;
+            font-family: 'Georgia', serif;
+        }
+
+        .trajetoria ul {
+            list-style-type: none;
+        }
+
+        .trajetoria li {
+            background: #ffd9ec;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(216, 92, 153, 0.2);
+            position: relative;
+        }
+
+        .trajetoria li::before {
+            content: '🦋';
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5em;
+            color: #d85c99;
+        }
+
+        .trajetoria strong {
+            display: block;
+            margin-bottom: 6px;
+            color: #a0306a;
+        }
+
+        /* Seção de contato */
+        .contato {
+            background: #ffd9ec;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(216, 92, 153, 0.25);
+            text-align: center;
+        }
+
+        .contato p {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+
+        .contato a {
+            color: #a0306a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contato a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #d85c99;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 30px 30px 0 0;
+            font-style: italic;
+            box-shadow: 0 -4px 10px rgba(216, 92, 153, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <!-- Borboletas -->
+    <div class="butterfly"></div>
+    <div class="butterfly"></div>
+    <div class="butterfly"></div>
+    <div class="butterfly"></div>
+    <div class="butterfly"></div>
+
+    <header>
+        <h1>Gabriely Vitória Hilário</h1>
+        <p>Portfólio Pessoal</p>
+    </header>
+
+    <main>
+        <section class="sobre">
+            <h2>Sobre Mim</h2>
+            <p>
+                Me chamo <strong>Gabriely Vitória Hilário</strong>, tenho <strong>18 anos</strong> e nasci no dia <strong>29 de setembro de 2007</strong>.
+                Moro em <strong>Jussara, Paraná</strong>, com meus pais e meus dois irmãos.
+                Sou apaixonada por <strong>tecnologia, arte e música</strong>.
+                Desde pequena, sempre tive curiosidade em entender como as coisas funcionam e busco constantemente evoluir pessoal e profissionalmente.
+                Meu objetivo é transformar meus sonhos em realidade através da dedicação, estudo e trabalho contínuo.
+            </p>
+        </section>
+
+        <section class="objetivos">
+            <h2>Objetivos de Vida</h2>
+            <p>
+                Pretendo me formar em <strong>Fisioterapia</strong> e iniciar minha carreira na área de <strong>Reabilitação Física</strong>.
+                Meu sonho é ajudar pessoas a recuperarem a mobilidade e qualidade de vida, unindo conhecimento técnico e cuidado humano.
+            </p>
+        </section>
+
+        <section class="trajetoria">
+            <h2>Minha Trajetória Escolar</h2>
+            <ul>
+                <li>
+                    <strong>Ensino Fundamental – Colégio Senador M. Barros (2019 - 2022)</strong>
+                    Aprendi as bases da educação formal, participei de feiras e desenvolvi habilidades sociais.
+                </li>
+                <li>
+                    <strong>Ensino Médio – Colégio Sesi da Indústria (2024 - 2025)</strong>
+                    Aprofundei meu interesse por matérias como Filosofia, Sociologia e História.
+                </li>
+                <li>
+                    <strong>Atualmente</strong>
+                    Estou estudando e me preparando para seguir carreira na área da saúde e fisioterapia.
+                </li>
+            </ul>
+        </section>
+
+        <section class="contato">
+            <h2>Contato</h2>
+            <p>📧 <strong>E-mail:</strong> <a href="mailto:gabrielyhilario438@gmail.com">gabrielyhilario438@gmail.com</a></p>
+            <p>📱 <strong>Telefone:</strong> (44) 99899-9493</p>
+            <p>🌸 <strong>Instagram:</strong> <a href="https://www.instagram.com/seuusuario" target="_blank">@seuusuario</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - GABI. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meu Portfólio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #ffe6f0;
+            color: #4b2a48;
+            line-height: 1.6;
+            background-image: url('https://i.imgur.com/vHbqtNQ.png'), url('https://i.imgur.com/jP0ov6C.png');
+            background-repeat: no-repeat, no-repeat;
+            background-position: top left, bottom right;
+            background-size: 150px 150px, 150px 150px;
+            position: relative;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Borboletas rosas */
+        .butterfly {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background-image: url('https://i.pinimg.com/originals/8b/bf/36/8bbf36c7dbb67d3a6c6a384c27d6cf3b.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0.7;
+            animation: float 10s ease-in-out infinite;
+        }
+
+        /* Diferentes posições */
+        .butterfly:nth-child(1) { top: 10%; left: 5%; animation-delay: 0s; }
+        .butterfly:nth-child(2) { top: 25%; left: 80%; animation-delay: 2s; transform: scale(0.8) rotate(10deg); }
+        .butterfly:nth-child(3) { top: 60%; left: 20%; animation-delay: 4s; transform: scale(1.1); }
+        .butterfly:nth-child(4) { top: 75%; left: 70%; animation-delay: 6s; transform: scale(0.9); }
+        .butterfly:nth-child(5) { top: 50%; left: 50%; animation-delay: 3s; transform: scale(0.7); }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.7;
+            }
+            50% {
+                transform: translateY(-20px) rotate(10deg);
+                opacity: 1;
+            }
+        }
+
+        header {
+            background-color: #d85c99;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 0 0 30px 30px;
+            z-index: 10;
+        }
+
+        header h1 {
+            font-size: 3em;
+            text-shadow: 1px 1px 3px #b24f87;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            background: #fff0f8cc;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(216, 92, 153, 0.3);
+            position: relative;
+            z-index: 10;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            color: #d85c99;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #f8cce6;
+            padding-bottom: 10px;
+            font-family: 'Georgia', serif;
+        }
+
+        .trajetoria ul {
+            list-style-type: none;
+        }
+
+        .trajetoria li {
+            background: #ffd9ec;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(216, 92, 153, 0.2);
+            position: relative;
+        }
+
+        .trajetoria li::before {
+            content: '🦋';
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5em;
+            color: #d85c99;
+        }
+
+        .trajetoria strong {
+            display: block;
+            margin-bottom: 6px;
+            color: #a0306a;
+        }
+
+        /* Seção de contato */
+        .contato {
+            background: #ffd9ec;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(216, 92, 153, 0.25);
+            text-align: center;
+        }
+
+        .contato p {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+
+        .contato a {
+            color: #a0306a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contato a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #d85c99;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 30px 30px 0 0;
+            font-style: italic;
+            box-shadow: 0 -4px 10px rgba(216, 92, 153, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <!-- Borboletas -->
+    <div class="butterfly"></div>
+    <div class="butterfly"></div>
+    <div class="butterfly"></div>
+    <div class="butterfly"></div>
+    <div class="butterfly"></div>
+
+    <header>
+        <h1>Gabriely Vitória Hilário</h1>
+        <p>Portfólio Pessoal</p>
+    </header>
+
+    <main>
+        <section class="sobre">
+            <h2>Sobre Mim</h2>
+            <p>
+                Me chamo <strong>Gabriely Vitória Hilário</strong>, tenho <strong>18 anos</strong> e nasci no dia <strong>29 de setembro de 2007</strong>.
+                Moro em <strong>Jussara, Paraná</strong>, com meus pais e tenho dois irmãos mais velhos.
+                Sou apaixonada por <strong>tecnologia, arte e música</strong>.
+                Desde pequena, sempre tive curiosidade em entender como as coisas funcionam e busco constantemente evoluir pessoal e profissionalmente.
+                Meu objetivo é transformar meus sonhos em realidade através da dedicação, estudo e trabalho contínuo.
+            </p>
+        </section>
+
+        <section class="objetivos">
+            <h2>Objetivos de Vida</h2>
+            <p>
+                Pretendo me formar em <strong>Fisioterapia</strong> e iniciar minha carreira na área de <strong>Reabilitação Física</strong>.
+                Meu sonho é ajudar pessoas a recuperarem a mobilidade e qualidade de vida, unindo conhecimento técnico e cuidado humano.
+            </p>
+        </section>
+
+        <section class="trajetoria">
+            <h2>Minha Trajetória Escolar</h2>
+            <ul>
+                <li>
+                    <strong>Ensino Fundamental – Colégio Senador M. Barros (2019 - 2022)</strong>
+                    Aprendi as bases da educação formal, participei de feiras e desenvolvi habilidades sociais.
+                </li>
+                <li>
+                    <strong>Ensino Médio – Colégio Sesi da Indústria (2024 - 2025)</strong>
+                    Aprofundei meu interesse por matérias como Filosofia, Sociologia e História.
+                </li>
+                <li>
+                    <strong>Atualmente</strong>
+                    Estou estudando e me preparando para seguir carreira na área da saúde e fisioterapia.
+                </li>
+            </ul>
+        </section>
+
+        <section class="contato">
+            <h2>Contato</h2>
+            <p>📧 <strong>E-mail:</strong> <a href="mailto:gabrielyhilario438@gmail.com">gabrielyhilario438@gmail.com</a></p>
+            <p>📱 <strong>Telefone:</strong> (44) 99899-9493</p>
+            <p>🌸 <strong>Instagram:</strong> <a href="https://www.instagram.com/seuusuario" target="_blank">@seuusuario</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - GABI. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
